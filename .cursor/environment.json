@@ -1,0 +1,4 @@
+{
+  "name": "claude-video / watch skill",
+  "install": "./.cursor/install.sh"
+}
